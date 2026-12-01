@@ -135,11 +135,11 @@ p { margin: 0 0 1rem; }
 .meta { font-family: var(--sans); font-size: 0.9rem; color: var(--muted); line-height: 1.5; }
 
 /* ---------- About Me ---------- */
-.bio { display: grid; grid-template-columns: 16rem minmax(0, var(--measure)); gap: 3.5rem; align-items: start; }
+.bio { display: grid; grid-template-columns: 17rem minmax(0, var(--measure)); gap: 3.25rem; align-items: start; }
 
 .profile { position: sticky; top: calc(var(--header-h) + 2rem); }
 .profile img {
-  width: 12rem; height: 12rem; border-radius: 50%; object-fit: cover; display: block;
+  width: 14.5rem; height: 14.5rem; border-radius: 50%; object-fit: cover; display: block;
   border: 3px solid var(--panel); box-shadow: 0 0 0 1px var(--rule), 0 8px 24px rgba(35, 10, 30, 0.15);
   background: var(--accent-soft);
 }
@@ -233,8 +233,8 @@ ul.plain .meta { display: block; margin-top: 0.1rem; }
   body.home main { margin-top: 30vh; }
   h1 { font-size: 2rem; }
   .bio { grid-template-columns: 1fr; gap: 2rem; }
-  .profile { position: static; display: grid; grid-template-columns: 7.5rem 1fr; gap: 0 1.25rem; align-items: center; }
-  .profile img { width: 7.5rem; height: 7.5rem; grid-row: span 4; }
+  .profile { position: static; display: grid; grid-template-columns: 9rem 1fr; gap: 0 1.25rem; align-items: center; }
+  .profile img { width: 9rem; height: 9rem; grid-row: span 4; }
   .profile .name { margin-top: 0; font-size: 1.35rem; }
   .icons { margin-top: 0.4rem; }
   .two-col { grid-template-columns: 1fr; }
