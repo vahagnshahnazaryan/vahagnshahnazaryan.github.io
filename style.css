@@ -270,6 +270,8 @@ ul.plain .meta { display: block; margin-top: 0.1rem; }
 .crumbs { font-family: var(--sans); font-size: 0.9rem; color: var(--muted); margin: 0 0 1.25rem; }
 .crumbs span { margin: 0 0.35rem; }
 
+h1.with-subtitle { margin-bottom: 0.4rem; }
+.subtitle { font-family: var(--sans); font-size: 1.35rem; font-weight: 700; line-height: 1.3; color: var(--ink); margin: 0 0 1.5rem; }
 h1.long-title { font-size: 1.9rem; line-height: 1.25; }
 .course h2 { font-size: 1.25rem; margin-top: 2.25rem; }
 blockquote {
