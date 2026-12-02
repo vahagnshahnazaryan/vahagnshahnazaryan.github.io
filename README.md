@@ -14,8 +14,10 @@ The files:
 | File | What it is |
 |---|---|
 | index.html, cv.html, research.html, teaching.html, experience.html | The five main pages |
-| econ1010.html, teaching-philosophy.html, teaching-reviews.html, teaching-certifications.html | The four pages behind the buttons on the Teaching page |
+| econ1010.html, teaching-philosophy.html, teaching-reviews.html, teaching-certifications.html | The pages behind the four buttons on the Teaching page |
 | teaching-philosophy.pdf | Your teaching philosophy statement, shown on the Teaching Philosophy page |
+| syllabus.html, syllabus-econ1010-fall2026.pdf | The ECON-1010 syllabus page and the syllabus file it shows |
+| practical-course-design-plan.docx | Your Practical Course Design plan (Word), downloaded from the Introduction to Microeconomics page |
 | style.css | Colors, fonts, and layout for every page |
 | background.jpg, background-small.jpg | The Yerevan and Ararat background (the smaller one is for phones) |
 | profile.jpg | Your photo |
