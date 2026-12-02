@@ -13,10 +13,12 @@ The files:
 
 | File | What it is |
 |---|---|
-| index.html, cv.html, research.html, teaching.html, experience.html | The five pages |
+| index.html, cv.html, research.html, teaching.html, experience.html | The five main pages |
+| econ1010.html, teaching-philosophy.html, teaching-reviews.html, teaching-certifications.html | The four pages behind the buttons on the Teaching page |
+| teaching-philosophy.pdf | Your teaching philosophy statement, shown on the Teaching Philosophy page |
 | style.css | Colors, fonts, and layout for every page |
 | background.jpg, background-small.jpg | The Yerevan and Ararat background (the smaller one is for phones) |
-| profile.jpg | Your photo; replace it with your own, using the same name |
+| profile.jpg | Your photo |
 | cv.pdf | Your CV; replace it with your own, using the same name |
 | favicon.svg | The small icon shown in the browser tab |
 
